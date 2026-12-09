@@ -398,19 +398,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hakjeom-2027-02-01-2c676ce915fa@e-hakjeom.local
 ORGANIZER;CN=학점은행제 로드맵:mailto:hakjeom@e-hakjeom.local
-SEQUENCE:232
-DTSTAMP:20261124T000000Z
+SEQUENCE:233
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Seoul:20270201T090000
 DTEND;TZID=Asia/Seoul:20270201T093000
-SUMMARY:[학점] 2027(상) K-MOOC 19학점 신청 (날짜 추정)
-DESCRIPTION:교양 10 + 자유 9. ★ 6월 안에 성적이 나오는 강
- 좌만\n판정은 python 판정.py 로 — 이름만 보고 짐작하면 
- 틀립니다\n\n※ 아직 공고 전이라 날짜는 추정입니다. 공
- 고로 확인하고 이 일정을 고치세요.
+SUMMARY:[학점] 2027(상) K-MOOC 24학점 신청 (날짜 추정)
+DESCRIPTION:교양 15 + 자유 9 = 24 (학기 상한\, 140에 여유 5). 
+ ★ 6월 안에 성적이 나오는 강좌만\n판정은 python 판정.py 
+ 로 — 이름만 보고 짐작하면 틀립니다\n\n※ 아직 공고 
+ 전이라 날짜는 추정입니다. 공고로 확인하고 이 일정을 
+ 고치세요.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:PT0S
-DESCRIPTION:2027(상) K-MOOC 19학점 신청
+DESCRIPTION:2027(상) K-MOOC 24학점 신청
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -596,15 +597,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hakjeom-2027-06-14-99629754690f@e-hakjeom.local
 ORGANIZER;CN=학점은행제 로드맵:mailto:hakjeom@e-hakjeom.local
-SEQUENCE:232
-DTSTAMP:20261124T000000Z
+SEQUENCE:233
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Seoul:20270614T090000
 DTEND;TZID=Asia/Seoul:20270614T093000
 SUMMARY:[학점] ★ 남은 학점 인정신청 + 8월 학위신청 시작
 DESCRIPTION:3분기 온라인: 학점인정 6/14~7/30 · 학위신청 6/14~
  7/15\n정보처리기사 20 + 네트워크관리사 14 + 독학사 10 + K-
- MOOC 19 → 140학점\n인정 처리 중 학위신청 가능 여부는 160
- 0-0400 확인
+ MOOC 24 → 145학점 (요건 140 + 여유 5)\n인정 처리 중 학위신
+ 청 가능 여부는 1600-0400 확인
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:PT0S
