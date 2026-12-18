@@ -270,15 +270,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hakjeom-2026-12-20-5b04b03e1e13@e-hakjeom.local
 ORGANIZER;CN=학점은행제 로드맵:mailto:hakjeom@e-hakjeom.local
-SEQUENCE:231
-DTSTAMP:20260820T000000Z
+SEQUENCE:234
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Asia/Seoul:20261220T090000
 DTEND;TZID=Asia/Seoul:20261220T093000
 SUMMARY:[학점] 커피학개론 · 평생교육론 종강 (2026 하반
  기 끝)
 DESCRIPTION:남서울대 2과목 수강 종료 · 오늘까지 → 2026(
- 하) 8과목 전부 종료\n다음: 2027.1월 등록월에 23학점 인
- 정신청 (호환과목 3개 교양 지정 잊지 말 것)
+ 하) 8과목 전부 종료\n다음: 성적이 다 나오면(1/18쯤) 23
+ 학점 인정신청 · 마감 1/29 (호환과목 5개 교양 지정 잊
+ 지 말 것)
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:PT0S
@@ -301,15 +302,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hakjeom-2026-12-21-eccc9c462f2f@e-hakjeom.local
 ORGANIZER;CN=학점은행제 로드맵:mailto:hakjeom@e-hakjeom.local
-SEQUENCE:232
-DTSTAMP:20261124T000000Z
+SEQUENCE:234
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[학점] 23학점 인정신청 (12/14~1/29)
-DESCRIPTION:★ 종강·성적 확인되면 바로 cb.or.kr [학점인정 
- 신청]\n호환과목 3개는 반드시 '교양'으로 지정 (9학점이 
- 걸린 문제)\n  빅데이터개론 · 현대인의정신건강 · 평생
- 교육론\n2027 공고: 1분기 온라인 접수 2026.12.14~2027.1.29
+DESCRIPTION:★ 8과목이 다 뜨면(1/18쯤) 한꺼번에 cb.or.kr [학
+ 점인정 신청]\n호환과목 5개는 반드시 '교양'으로 지정 (
+ 14학점이 걸린 문제)\n  빅데이터개론 · 문화관광론 · 
+ 현대인의정신건강 · 평생교육론 · 커피학개론\n2027 공
+ 고: 1분기 온라인 접수 2026.12.14~2027.1.29
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:PT0S
@@ -398,16 +400,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hakjeom-2027-02-01-2c676ce915fa@e-hakjeom.local
 ORGANIZER;CN=학점은행제 로드맵:mailto:hakjeom@e-hakjeom.local
-SEQUENCE:233
-DTSTAMP:20261209T000000Z
+SEQUENCE:234
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Asia/Seoul:20270201T090000
 DTEND;TZID=Asia/Seoul:20270201T093000
 SUMMARY:[학점] 2027(상) K-MOOC 24학점 신청 (날짜 추정)
-DESCRIPTION:교양 15 + 자유 9 = 24 (학기 상한\, 140에 여유 5). 
- ★ 6월 안에 성적이 나오는 강좌만\n판정은 python 판정.py 
- 로 — 이름만 보고 짐작하면 틀립니다\n\n※ 아직 공고 
- 전이라 날짜는 추정입니다. 공고로 확인하고 이 일정을 
- 고치세요.
+DESCRIPTION:2월 초 운영일정 공지를 보고 과목 확정 (아래
+ 는 2026년 상반기 기준 후보)\n필수 교양 11: 운동과건강 
+ · 생활과한의학 · 세시풍속론(교양 지정) · 국토와환
+ 경\n추천 7: 컴퓨터특강 · 인터넷프로그래밍(전공) · 생
+ 활일본어(교양)\n자유 6: 설득커뮤니케이션 · e-비즈니
+ 스전략 등\n2026년 신청 시작: 인하공전·대구한의대·성
+ 신여대 2/9 · 한동대 2/16 · 제주대 2/19 (선착순)\n★ 6/17 
+ 전에 종강하는 강좌로 · 이미 들은 과목은 다른 대학 
+ 것도 중복 불가\n\n※ 아직 공고 전이라 날짜는 추정입
+ 니다. 공고로 확인하고 이 일정을 고치세요.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:PT0S
